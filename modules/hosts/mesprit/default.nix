@@ -5,6 +5,7 @@
 { 
   flake.nixosConfigurations.mesprit = input.nixpkgs.lib.nixosSystem {
     modules = with self.nixosModules; [
+      userSummer
       base
     ];
   };
