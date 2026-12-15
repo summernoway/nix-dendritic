@@ -27,6 +27,9 @@
     # shared firewall configuration
     networking.firewall.allowedTCPPorts = [ 22 ];
     networking.firewall.allowedUDPPorts = [ 22 ];
+    
+    # bootloader configuration
+    boot.loader.systemd-boot.enable = true;
   }
 }
       
