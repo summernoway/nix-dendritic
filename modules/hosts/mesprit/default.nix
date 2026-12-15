@@ -1,0 +1,11 @@
+# entry point for mesprit gaming laptop
+# imports self (for self.nixosModules) and inputs defined in flake.nix
+{ self, inputs, ... }:
+
+{ 
+  flake.nixosConfigurations.mesprit = input.nixpkgs.lib.nixosSystem {
+    modules = with self.nixosModules; [
+      base
+    ];
+  };
+}
