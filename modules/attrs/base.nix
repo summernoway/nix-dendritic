@@ -19,6 +19,8 @@
     # base configuration
     # enables nix-command and flakes
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
+    # sorry RMS
+    nixpkgs.config.allowUnfree = true;
 
     # locale/timezone
     time.timeZone = "Europe/London";
