@@ -6,8 +6,7 @@
     let 
       modules = with self.nixosModules; [
         networkManager
-        hyprland
-        duxShell
+        gnome
       ];
     in 
 
