@@ -11,5 +11,5 @@
         restartIfChanged = true;
       };
     };
-  }
+  };
 }

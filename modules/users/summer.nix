@@ -11,7 +11,8 @@
         "render"
         "pipewire"
         "libvirt"
+        "jellyfin"
       ];
     };
-  }
+  };
 }
